@@ -52,8 +52,31 @@
 }
 @media (max-width: 560px) { .rv-rubros { grid-template-columns: 1fr; } .rv-pasos h3 { font-size: 18px; } .rv-pasos p { font-size: 15px; } .rv-fila .ink-btn { flex: 1 1 100%; } .rv-hero__img { margin-inline: calc(var(--pad) * -.5); } }
 
+/* ---------- Por qué ---------- */
+.rv-porque { padding-bottom: clamp(48px, 6vw, 72px); } .rv .rv-porque > .title, .rv-datos > .title { max-width: 18ch; text-wrap: balance; }
+.rv-versus { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.rv-v { border-radius: 20px; padding: clamp(24px, 3vw, 40px); } .rv-v h3 { font: 700 26px/1.2 var(--f-ink); letter-spacing: -.02em; margin: 0 0 18px; } .rv-v ol { list-style: none; counter-reset: p; margin: 0; padding: 0; }
+.rv-v li { counter-increment: p; display: flex; align-items: center; gap: 14px; padding: 13px 0; font-size: 18px; line-height: 1.35; font-weight: 500; } .rv-v li::before { content: counter(p); flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; font: 700 15px/1 var(--f-ink); }
+.rv-v--antes { background: var(--paper); border: 1px solid var(--line); color: var(--text); } .rv-v--antes h3 { color: var(--ink); } .rv-v--antes li + li { border-top: 1px solid var(--line); } .rv-v--antes li::before { background: var(--bg-alt); color: var(--ink); }
+.rv-v--antes i { margin-left: auto; font: 600 15px/1 var(--f-label); color: #A8330B; } :root[data-theme="dark"] .rv-v--antes i { color: #FF8A63; }
+.rv-v--ahora { background: var(--noche); color: #fff; display: flex; flex-direction: column; } .rv-v--ahora li { font-size: 21px; font-weight: 600; padding: 15px 0; } .rv-v--ahora li::before { background: var(--amarillo); color: #111; }
+.rv-v--ahora p { margin: auto 0 0; padding-top: 28px; font: 700 clamp(28px, 3.2vw, 40px)/1.1 var(--f-ink); letter-spacing: -.03em; color: var(--amarillo); text-wrap: balance; }
+.rv-mas { background: var(--amarillo); color: #111; } .rv-mas__in { max-width: 1180px; margin: 0 auto; padding: clamp(20px, 3vw, 40px) var(--pad); }
+.rv-mas__in > div { display: grid; grid-template-columns: 6fr 5fr; gap: 8px 40px; align-items: center; padding: clamp(20px, 2.6vw, 32px) 0; } .rv-mas__in > div + div { border-top: 3px solid #111; }
+.rv-mas h3 { font: 700 clamp(36px, 5.6vw, 68px)/1 var(--f-ink); letter-spacing: -.045em; margin: 0; text-wrap: balance; } .rv-mas p { margin: 0; font-size: 19px; line-height: 1.5; max-width: 40ch; }
+.rv-datos dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin: 32px 0 24px; } .rv-datos dl div { border-top: 4px solid var(--naranja); padding-top: 18px; } .rv-datos dt { font: 700 clamp(30px, 3.4vw, 42px)/1.05 var(--f-ink); letter-spacing: -.035em; color: var(--ink); } .rv-datos dd { margin: 10px 0 0; font-size: 18px; max-width: 28ch; }
+.rv-fuente { font-size: 15px; color: var(--muted); max-width: 88ch; } .rv-remate { margin: 40px 0 0; font: 700 clamp(26px, 3.4vw, 40px)/1.15 var(--f-ink); letter-spacing: -.03em; color: var(--ink); max-width: 24ch; text-wrap: balance; }
+.rv-datos { padding-bottom: clamp(32px, 4vw, 48px); }
+
+/* ---------- Ajustes a pedido ---------- */
+.rv-ajuste { background: var(--naranja); color: #111; } .rv-ajuste__in { max-width: 1180px; margin: 0 auto; padding: clamp(56px, 7vw, 96px) var(--pad); display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 32px clamp(32px, 6vw, 88px); align-items: center; }
+.rv-ajuste .title { color: #111; text-wrap: balance; } .rv-ajuste p { font-size: 20px; line-height: 1.5; margin: 0; max-width: 42ch; } .rv-ajuste ul { list-style: none; margin: 0; padding: 0; } .rv-ajuste li { padding: 15px 0; border-top: 2px solid #111; font-size: 20px; font-weight: 600; } .rv-ajuste li:last-child { border-bottom: 2px solid #111; }
+
 /* ---------- Bloque en la portada (index.html) ---------- */
 .promo-rv { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); align-items: center; gap: 24px; margin-top: 28px; background: #0F2A5F; color: #fff; border-radius: var(--radius); overflow: hidden; }
 .promo-rv > div { padding: clamp(26px, 4vw, 48px); } .promo-rv h3 { font: 700 clamp(26px, 3.2vw, 38px)/1.1 var(--f-ink); letter-spacing: -.03em; margin: 0 0 12px; text-wrap: balance; } .promo-rv p { color: rgba(255, 255, 255, .88); } .promo-rv b { color: #FFE600; }
 .promo-rv img { width: 100%; height: auto; padding: 28px 32px 28px 0; } .promo-rv .ink-btn { background: #FFE600; border-color: #FFE600; color: #111; }
 @media (max-width: 860px) { .promo-rv { grid-template-columns: 1fr; gap: 0; } .promo-rv img { padding: 0 24px 28px; } }
+
+@media (min-width: 961px) and (max-width: 1120px) { .rv .nav__cta { display: inline-flex; } .rv .nav__links { gap: 14px; } }
+@media (max-width: 900px) { .rv-versus, .rv-mas__in > div, .rv-datos dl, .rv-ajuste__in { grid-template-columns: minmax(0, 1fr); } .rv-datos dd { max-width: none; } }
