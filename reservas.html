@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web con reservas y Mercado Pago para emprendedores | Guambia Software</title>
+  <meta name="description" content="Una web a medida para tu emprendimiento: tus clientes eligen el servicio, arman su presupuesto, agendan y pagan con Mercado Pago. USD 1.500 con dominio y primer año incluidos." />
+  <meta name="theme-color" content="#0F2A5F" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tus clientes reservan y pagan solos" />
+  <meta property="og:description" content="Web a medida con agenda y Mercado Pago para emprendedores. Probá la demo." />
+  <meta property="og:url" content="https://guambia.vercel.app/reservas.html" />
+  <meta property="og:image" content="https://guambia.vercel.app/assets/reservas/compartir.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="reservas.css" />
+  <script>
+    try { const t = localStorage.getItem('guambia-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body class="rv">
+  <div class="progress-bar" aria-hidden="true"></div>
+  <a href="#main" class="skip">Saltar al contenido</a>
+
+  <header class="nav">
+    <a href="index.html" class="nav__logo" aria-label="Guambia Software, inicio"><img src="assets/logo.png" alt="Guambia Software" /></a>
+    <nav class="nav__links" id="menu">
+      <a href="#como">Cómo funciona</a>
+      <a href="#panel">Tu panel</a>
+      <a href="#demo">Demo</a>
+      <a href="#precio">Precio</a>
+      <a href="#dudas">Preguntas</a>
+      <a href="index.html">Otros planes</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="#contacto" class="ink-btn ink-btn--blue nav__cta">Quiero la mía</a>
+      <button class="ink-btn ink-btn--icon" id="themeToggle" aria-label="Cambiar entre modo claro y oscuro">☀</button>
+      <button class="ink-btn ink-btn--icon burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="rv-hero" id="top">
+      <div class="rv-hero__in">
+        <div class="rv-hero__txt">
+          <h1>Tus clientes reservan y pagan solos.</h1>
+          <p>Hacemos la web de tu emprendimiento con agenda y Mercado Pago. Tu cliente elige el servicio, ve el precio, se agenda y paga. Vos te enterás cuando ya está todo listo.</p>
+          <div class="rv-fila">
+            <a href="#demo" class="ink-btn rv-amarillo">Probar la demo</a>
+            <a href="#contacto" class="ink-btn rv-borde">Quiero la mía</a>
+          </div>
+          <p class="rv-hero__precio"><b>USD 1.500</b>, con dominio y primer año incluidos.</p>
+        </div>
+        <div class="rv-hero__img">
+          <img class="t t1" src="assets/reservas/cel-taller.webp" alt="Web de un taller de cerámica en el celular" width="760" height="1080" />
+          <img class="t t3" src="assets/reservas/cel-entrenamiento.webp" alt="Reserva confirmada en la web de una entrenadora" width="760" height="1080" />
+          <img class="t t2" src="assets/reservas/cel-barberia.webp" alt="Calendario de turnos en la web de una barbería" width="760" height="1080" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="como">
+      <h2 class="title">Del “¿tenés lugar?” al turno pago, sin mensajes.</h2>
+      <p class="intro">Este es el camino completo de tu cliente. Lo hace desde el celular, a la hora que quiera.</p>
+      <ol class="rv-pasos">
+        <li><img src="assets/reservas/paso-servicio.webp" alt="Pantalla para elegir servicio y pack" width="640" height="640" loading="lazy" /><h3>Elige lo que necesita</h3><p>Tus servicios, packs y extras con foto, duración y precio.</p></li>
+        <li><img src="assets/reservas/paso-presupuesto.webp" alt="Presupuesto con el total calculado" width="640" height="640" loading="lazy" /><h3>Ve su presupuesto</h3><p>El total se arma solo mientras elige, con descuentos incluidos.</p></li>
+        <li><img src="assets/reservas/paso-horario.webp" alt="Calendario con días y horarios libres" width="640" height="640" loading="lazy" /><h3>Agenda</h3><p>Solo aparecen los horarios que tenés libres. Dos personas no pueden tomar el mismo.</p></li>
+        <li><img src="assets/reservas/paso-datos.webp" alt="Formulario con los datos del cliente" width="640" height="640" loading="lazy" /><h3>Deja sus datos</h3><p>El formulario pregunta lo que vos necesitás saber antes de atenderlo.</p></li>
+        <li><img src="assets/reservas/paso-pago.webp" alt="Pantalla de pago con opción de seña" width="640" height="640" loading="lazy" /><h3>Paga con Mercado Pago</h3><p>El total o una seña. La plata va a tu cuenta.</p></li>
+        <li><img src="assets/reservas/paso-listo.webp" alt="Reserva confirmada con código" width="640" height="640" loading="lazy" /><h3>Se gestiona solo</h3><p>Con su código cambia o cancela el turno, según las reglas que pongas.</p></li>
+      </ol>
+    </section>
+
+    <section class="rv-panel" id="panel">
+      <div class="rv-panel__in">
+        <div>
+          <h2 class="title">Vos abrís el panel y ves el día armado.</h2>
+          <ul class="rv-lista">
+            <li><b>Quién viene y a qué hora</b>, con lo que pidió y lo que te contó en el formulario.</li>
+            <li><b>Qué está pago</b> y qué te falta cobrar.</li>
+            <li><b>Bloqueás un horario</b> con un toque si ese día no podés.</li>
+          </ul>
+          <a class="ink-btn rv-borde" href="demo/?rubro=barberia#/panel">Ver el panel de la demo</a>
+        </div>
+        <img src="assets/reservas/panel.webp" alt="Panel con la agenda del día, los turnos y lo cobrado" width="1180" height="800" loading="lazy" />
+      </div>
+    </section>
+
+    <section class="section" id="demo">
+      <h2 class="title">Probala con el nombre de tu emprendimiento.</h2>
+      <p class="intro">Escribí cómo se llama, elegí el rubro más parecido y hacé una reserva de prueba. Los pagos son simulados.</p>
+      <form class="rv-nombre" action="demo/" method="get" id="formDemo">
+        <label for="negocio">¿Cómo se llama tu emprendimiento?</label>
+        <input id="negocio" name="negocio" type="text" maxlength="40" autocomplete="organization" placeholder="Ej.: Estudio Lunares" />
+      </form>
+      <div class="rv-rubros">
+        <a href="demo/?rubro=taller" data-rubro="taller"><img src="assets/reservas/web-taller.webp" alt="" width="1180" height="600" loading="lazy" /><b>Clases y talleres</b><span>Abrir la demo</span></a>
+        <a href="demo/?rubro=barberia" data-rubro="barberia"><img src="assets/reservas/web-barberia.webp" alt="" width="1180" height="600" loading="lazy" /><b>Barbería y estética</b><span>Abrir la demo</span></a>
+        <a href="demo/?rubro=entrenamiento" data-rubro="entrenamiento"><img src="assets/reservas/web-entrenamiento.webp" alt="" width="1180" height="600" loading="lazy" /><b>Entrenamiento</b><span>Abrir la demo</span></a>
+        <a href="demo/?rubro=masajes" data-rubro="masajes"><img src="assets/reservas/web-masajes.webp" alt="" width="1180" height="600" loading="lazy" /><b>Masajes y bienestar</b><span>Abrir la demo</span></a>
+      </div>
+      <p class="rv-otros">También sirve para fotografía, tatuajes, uñas, clases particulares, paseos, consultorías y cualquier servicio que se agenda.</p>
+    </section>
+
+    <section class="section section--band" id="precio">
+      <h2 class="title">Un precio, todo adentro.</h2>
+      <div class="rv-precio">
+        <div class="rv-precio__n">
+          <p class="rv-precio__g"><small>USD</small>1.500</p>
+          <p>Pago único. Incluye el primer año completo.</p>
+          <a href="#contacto" class="ink-btn ink-btn--blue">Quiero la mía</a>
+        </div>
+        <ul class="rv-lista rv-lista--ok">
+          <li>Web diseñada para tu marca</li>
+          <li>Servicios, packs y presupuesto automático</li>
+          <li>Agenda online con tus horarios</li>
+          <li>Formulario con los datos que necesitás</li>
+          <li>Integración con Mercado Pago</li>
+          <li>Tus clientes cambian o cancelan solos</li>
+          <li>Panel con tu agenda y tus cobros</li>
+          <li>Dominio</li>
+          <li>1 año de garantía de deploy</li>
+        </ul>
+      </div>
+      <div class="rv-anios">
+        <div><b>Primer año</b><span>Incluido en los USD 1.500: dominio, hosting y garantía de deploy.</span></div>
+        <div><b>Después, USD 20 por mes</b><span>Es el hosting: lo que mantiene tu web publicada.</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="dudas">
+      <h2 class="title">Preguntas frecuentes</h2>
+      <div class="rv-dudas">
+        <details><summary>¿Qué es la garantía de deploy?</summary><p>Durante el primer año nos ocupamos de que tu web esté publicada y funcionando, sin costo extra.</p></details>
+        <details><summary>¿A dónde va la plata de las reservas?</summary><p>A tu cuenta de Mercado Pago. Necesitás tener una a tu nombre o de tu empresa. Mercado Pago descuenta su propia comisión por cada cobro, según sus tarifas: no está incluida en nuestro precio.</p></details>
+        <details><summary>¿Qué pago después del primer año?</summary><p>USD 20 por mes de hosting.</p></details>
+        <details><summary>¿Puedo cobrar solo una seña?</summary><p>Sí. Definís si el cliente paga el total, una seña o si puede elegir.</p></details>
+        <details><summary>¿Va a quedar igual a la demo?</summary><p>No. La demo muestra cómo funciona. Tu web lleva tu marca, tus fotos, tus servicios y tus reglas.</p></details>
+        <details><summary>¿Y si solo necesito una página, sin reservas?</summary><p>Para eso tenemos <a class="ink-link" href="index.html#planes">planes de diseño web desde $2.000 UYU</a>.</p></details>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="contact__box">
+        <h2 class="title">Contanos qué hacés y te mostramos cómo quedaría.</h2>
+        <p>Escribinos con el nombre de tu emprendimiento, tus servicios y cómo tomás los turnos hoy.</p>
+        <div class="hero__ctas">
+          <a href="mailto:colettostudios@gmail.com?subject=Quiero%20mi%20web%20con%20reservas&amp;body=Hola%2C%20quiero%20una%20web%20con%20reservas.%0A%0AMi%20emprendimiento%3A%20%0AQu%C3%A9%20servicios%20ofrezco%3A%20%0AC%C3%B3mo%20tomo%20los%20turnos%20hoy%3A%20" class="ink-btn ink-btn--red">Escribinos</a>
+          <a href="mailto:colettostudios@gmail.com" class="ink-link">colettostudios@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__cols">
+      <div><img src="assets/logo.png" alt="Guambia Software" class="footer__logo" /></div>
+      <div>
+        <p class="footer__h">Servicios</p>
+        <a href="#precio">Web con reservas</a>
+        <a href="index.html#planes">Planes de diseño web</a>
+        <a href="index.html#servicios">Software a medida</a>
+      </div>
+      <div>
+        <p class="footer__h">Contacto</p>
+        <a href="mailto:colettostudios@gmail.com">colettostudios@gmail.com</a>
+        <a href="https://www.linkedin.com/in/bruno-arias-cu%C3%B1a/" target="_blank" rel="noopener">LinkedIn de Bruno Arias</a>
+        <a href="https://www.linkedin.com/in/rodrigo-coletto-3615a925a" target="_blank" rel="noopener">LinkedIn de Rodrigo Coletto</a>
+      </div>
+    </div>
+    <p class="footer__legal">© <span id="year">2026</span> Guambia Software. Hecho en Montevideo. Los negocios de la demo son ejemplos inventados. <a href="privacidad.html">Política de privacidad</a></p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    // El nombre que escriben viaja a la demo elegida.
+    (() => {
+      const campo = document.getElementById('negocio');
+      const links = [...document.querySelectorAll('.rv-rubros a')];
+      const pintar = () => links.forEach(a => {
+        const q = new URLSearchParams({ rubro: a.dataset.rubro });
+        if (campo.value.trim()) q.set('negocio', campo.value.trim());
+        a.href = `demo/?${q}`;
+      });
+      campo.addEventListener('input', pintar);
+      document.getElementById('formDemo').addEventListener('submit', e => { e.preventDefault(); links[0].focus(); });
+      pintar();
+    })();
+  </script>
+</body>
+</html>

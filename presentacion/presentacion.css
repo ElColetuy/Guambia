@@ -1,0 +1,49 @@
+/* Tipografías */
+@font-face { font-family: Bangers; src: url(fuentes/bangers.woff2) format('woff2'); }
+@font-face { font-family: 'Space Grotesk'; font-weight: 300 700; src: url(fuentes/space-grotesk.woff2) format('woff2'); }
+@font-face { font-family: Inter; font-weight: 100 900; src: url(fuentes/inter.woff2) format('woff2'); }
+
+/* Láminas de 1920×1080 */
+section { width:1920px; height:1080px; box-sizing:border-box; padding:112px 128px; font-family:'Inter', Arial, sans-serif; color:#17181C; background:#FFFCF5; position:relative; overflow:hidden; }
+section.naranja { background:#FF4F18; } section.amarillo { background:#FFE600; } section.noche { background:#17181C; color:#FFFCF5; }
+h1 { font-family:'Bangers', Arial, sans-serif; font-weight:400; font-size:168px; line-height:0.95; letter-spacing:1px; margin:0; }
+h2 { font-family:'Space Grotesk', Arial, sans-serif; font-weight:700; font-size:76px; line-height:1.06; letter-spacing:-2px; margin:0; }
+h3 { font-family:'Space Grotesk', Arial, sans-serif; font-weight:700; font-size:40px; line-height:1.15; margin:0; }
+p { font-size:32px; line-height:1.4; margin:0; }
+.grande { font-size:42px; line-height:1.35; }
+.fila { display:flex; gap:80px; }
+.item { border-top:3px solid #17181C; padding:26px 0 30px; box-sizing:border-box; }
+.noche .item { border-top:3px solid #FFFCF5; }
+.item p { margin-top:8px; }
+.celu { box-sizing:border-box; background:#17181C; border-radius:58px; padding:12px; overflow:hidden; }
+.celu img { display:block; border-radius:46px; }
+.noche .celu { background:#3A3C44; }
+.globo { box-sizing:border-box; border:3px solid #17181C; border-radius:30px; padding:20px 30px; background:#FFFFFF; align-self:flex-start; }
+.globo.mio { background:#FFE600; align-self:flex-end; }
+.marco { box-sizing:border-box; border:6px solid #17181C; background:#FFFFFF; overflow:hidden; }
+
+[data-empresa] { font-weight: 600; }
+aside { display: none; }
+
+/* Visor */
+html, body { height: 100%; margin: 0; background: #000; overflow: hidden; }
+#escena { position: absolute; left: 50%; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+#escena > section { position: absolute; inset: 0; visibility: hidden; }
+#escena > section.activa { visibility: visible; }
+#barra { position: fixed; left: 0; right: 0; bottom: 0; height: 52px; display: flex; align-items: center; justify-content: center; gap: 8px; background: #17181C; color: #FFFCF5; font: 500 15px Inter, sans-serif; }
+#barra button, dialog button { min-height: 44px; min-width: 44px; padding: 0 14px; border: 0; border-radius: 8px; background: none; color: inherit; font: inherit; cursor: pointer; }
+#barra button:hover { background: #ffffff22; } #barra button[aria-pressed=true] { background: #FFE600; color: #17181C; } #barra #ant, #barra #sig { font-size: 26px; }
+#num { min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 3px solid #FFE600; outline-offset: 2px; }
+#nota { position: fixed; left: 0; right: 0; bottom: 52px; margin: 0; padding: 16px max(20px, 10vw); background: #FFE600; color: #17181C; font: 500 18px/1.45 Inter, sans-serif; }
+dialog { width: min(480px, calc(100vw - 32px)); box-sizing: border-box; border: 6px solid #17181C; padding: 28px; font: 400 17px/1.4 Inter, sans-serif; } dialog::backdrop { background: #000a; }
+dialog h2 { font-size: 32px; letter-spacing: -1px; margin-bottom: 18px; } dialog label { display: block; font-weight: 600; margin: 14px 0 6px; } dialog input, dialog select { width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; border: 2px solid #17181C; background: #fff; font: inherit; }
+dialog div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; } dialog button { background: #17181C; color: #fff; } dialog button:last-child { background: none; color: #17181C; text-decoration: underline; } dialog :focus-visible { outline-color: #FF4F18; }
+@media (max-width: 560px) { #barra { gap: 2px; font-size: 14px; } #barra button { padding: 0 8px; } #num { min-width: 44px; } }
+
+@page { size: 1920px 1080px; margin: 0; }
+@media print {
+  html, body { height: auto; overflow: visible; background: none; } #barra, #nota, dialog { display: none !important; }
+  #escena { position: static; transform: none !important; height: auto; } #escena > section { position: relative; visibility: visible; break-after: page; contain: size layout paint; } #escena > section:last-child { break-after: auto; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
