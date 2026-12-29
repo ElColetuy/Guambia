@@ -103,7 +103,7 @@
   // ---------- Piezas ----------
   function avisoHTML() {
     const link = k => { const q = new URLSearchParams({ rubro: k }); if (propio) q.set('negocio', propio); return `?${q}`; };
-    $('#aviso').innerHTML = `<p><a class="aviso__marca" href="../reservas.html">Guambia Software</a> <span>Demo: pagos simulados. Tus datos quedan en tu navegador.</span></p>
+    $('#aviso').innerHTML = `<p><a class="aviso__marca" href="../reservas.html">Guambia Software</a> <span>Demo con pagos simulados</span></p>
       <nav aria-label="Rubros de la demo">${Object.entries(window.RUBROS).map(([k, r]) => `<a href="${esc(link(k))}" ${k === rubro ? 'aria-current="true"' : ''}>${esc(r.etiqueta)}</a>`).join('')}</nav>
       <a class="aviso__panel" href="#/panel">Panel del negocio</a>`;
   }
